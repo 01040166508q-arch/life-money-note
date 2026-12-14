@@ -580,6 +580,18 @@ def build():
     # 정적 파일
     if ASSETS.exists():
         shutil.copytree(ASSETS, DIST / "assets", dirs_exist_ok=True)
+    # static/ 안의 파일은 사이트 최상단에 그대로 복사됩니다.
+    # (구글 서치콘솔·네이버 서치어드바이저 소유확인 파일, 파비콘 교체 등에 사용)
+    static_dir = ROOT / "static"
+    if static_dir.exists():
+        for item in static_dir.iterdir():
+            if item.name.startswith("README"):
+                continue
+            target = DIST / item.name
+            if item.is_dir():
+                shutil.copytree(item, target, dirs_exist_ok=True)
+            else:
+                shutil.copy2(item, target)
 
     # OG 이미지
     cat_colors = {
@@ -935,11 +947,6 @@ Sitemap: {cfg['base_url']}/sitemap.xml
 # (애드센스 > 사이트 > ads.txt 관리 화면에서 제공하는 한 줄을 그대로 붙여넣어도 됩니다)
 # google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
 """,
-    )
-
-    write(
-        "CNAME_NOT_USED.txt",
-        "커스텀 도메인(예: lifemoneynote.com)을 연결하면 Cloudflare Pages → Custom domains 에서 추가합니다.\n",
     )
 
     print(
