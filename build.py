@@ -599,6 +599,10 @@ def build():
                 cat_colors.get(p["category"], (17, 71, 108)))
 
     def write(rel, content):
+        # 구조화 데이터가 없는 페이지는 빈 ld+json 스크립트를 남기지 않습니다.
+        content = re.sub(
+            r'[ \t]*<script type="application/ld\+json">\s*</script>\n?', "", content
+        )
         path = DIST / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")

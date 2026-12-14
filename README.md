@@ -54,7 +54,6 @@ python3 build.py
 
 - **Cloudflare Pages**: 저장소와 연결되어 있고, 빌드 명령 없이 **출력 디렉터리 `dist`** 를 그대로 배포합니다.
   (빌드 명령을 넣고 싶다면 `python3 build.py`, 출력 디렉터리 `dist`)
-- **GitHub Pages**: 같은 저장소의 `gh-pages` 브랜치로 `dist` 내용을 올리면 미러로 동작합니다.
 
 ## 애드센스 승인 후 할 일
 
