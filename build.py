@@ -558,7 +558,7 @@ def toc_html(toc):
     items = "".join(
         f'<li class="lv{level}"><a href="#{i}">{esc(t)}</a></li>' for level, i, t in toc
     )
-    return f'<aside class="toc"><p class="toc-title">이 글의 목차</p><ol>{items}</ol></aside>'
+    return f'<aside class="toc"><p class="toc-title">이 글의 목차</p><ul>{items}</ul></aside>'
 
 
 def build():

@@ -174,8 +174,11 @@ h1,h2,h3,h4{line-height:1.35;letter-spacing:-0.02em;margin:0}
 /* 목차 */
 .toc{margin:26px 0 8px;padding:18px 20px;background:var(--soft);border:1px solid var(--line);border-radius:12px}
 .toc-title{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
-.toc ol{margin:0;padding-left:18px;font-size:15px;line-height:1.7}
-.toc li.lv3{margin-left:12px;font-size:14px;color:var(--muted);list-style:circle}
+.toc ul{margin:0;padding-left:0;list-style:none;font-size:15px;line-height:1.7}
+.toc li.lv2{padding-left:0}
+.toc li.lv2::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#9dc0da;margin:0 9px 3px 2px;vertical-align:middle}
+.toc li.lv3{margin-left:16px;font-size:14px;color:var(--muted)}
+.toc li.lv3::before{content:"";display:inline-block;width:4px;height:1px;background:#c3d3e2;margin:0 9px 4px 2px;vertical-align:middle}
 .toc a{color:var(--ink-soft)}
 .toc a:hover{color:var(--brand)}
 
