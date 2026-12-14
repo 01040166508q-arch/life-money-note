@@ -256,6 +256,7 @@ h1,h2,h3,h4{line-height:1.35;letter-spacing:-0.02em;margin:0}
   .card-grid{grid-template-columns:1fr;gap:20px}
   .home-intro{padding:32px 0 4px}
   .toc{padding:14px 16px}
+  .toc li.lv3{display:none}
   .article-wrap{padding-bottom:48px}
 }
 @media print{
