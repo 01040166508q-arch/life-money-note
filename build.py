@@ -392,10 +392,11 @@ def load_pages():
 # --------------------------------------------------------------------------
 
 FONT_CANDIDATES = [
-    "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf",
-    "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Bold.otf",
+    "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf",
+    "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Bold.ttf",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
     "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
+    "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc",
 ]
 
 
