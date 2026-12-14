@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="생활머니노트">
+  <rect width="64" height="64" rx="14" fill="#11476c"/>
+  <path d="M18 22h6l5 20 5-20h6l-8 24h-6z" fill="#fff" opacity=".35"/>
+  <text x="32" y="43" font-family="-apple-system,'Malgun Gothic',sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">₩</text>
+</svg>

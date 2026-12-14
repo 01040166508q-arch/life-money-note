@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://01040166508q-arch.github.io/life-money-note/sitemap.xml

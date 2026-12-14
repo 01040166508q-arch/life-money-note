@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{CANONICAL}}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#11476c">
+<!-- Open Graph -->
+<meta property="og:type" content="{{OG_TYPE}}">
+<meta property="og:site_name" content="{{SITE_NAME}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}}">
+<meta name="twitter:description" content="{{DESCRIPTION}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+<link rel="icon" href="{{BASE_URL}}/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{SITE_NAME}} RSS" href="{{BASE_URL}}/rss.xml">
+<link rel="stylesheet" href="{{BASE_URL}}/assets/style.css">
+{{ADSENSE_HEAD}}
+{{ANALYTICS}}
+<script type="application/ld+json">
+{{JSONLD}}
+</script>
+</head>
+<body class="{{BODY_CLASS}}">
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{BASE_URL}}/">
+      <span class="brand-mark">₩</span>
+      <span class="brand-text"><strong>{{SITE_NAME}}</strong><small>{{SITE_NAME_EN}}</small></span>
+    </a>
+    <nav class="nav-desktop" aria-label="주요 메뉴">
+      {{NAV_CATEGORIES}}
+      <span class="nav-sep" aria-hidden="true"></span>
+      {{NAV_PAGES}}
+    </nav>
+    <details class="nav-mobile">
+      <summary aria-label="메뉴 열기"><span></span><span></span><span></span></summary>
+      <nav aria-label="모바일 메뉴">
+        {{NAV_CATEGORIES}}
+        {{NAV_PAGES}}
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+{{CONTENT}}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong>{{SITE_NAME}}</strong>
+      <p>{{TAGLINE}}</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      {{NAV_PAGES}}
+      <a href="{{BASE_URL}}/rss.xml">RSS</a>
+    </nav>
+    <div class="footer-legal">
+      <p>운영 {{OPERATOR}} · 문의 <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+      <p>본 사이트의 글은 공개된 공식 자료를 정리한 정보이며, 개별 상황에 대한 세무·의료·법률 자문이 아닙니다.</p>
+      <p>© {{YEAR}} {{SITE_NAME}}. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

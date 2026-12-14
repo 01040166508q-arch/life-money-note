@@ -1,0 +1,44 @@
+{
+  "site_name": "생활머니노트",
+  "site_name_en": "Life Money Note",
+  "tagline": "생활금융·세금·지원금을 1분에 정리하는 정보 블로그",
+  "description": "연말정산·경정청구·건강보험료·정부 지원금처럼 생활에 바로 쓰이는 돈 이야기를 공식 자료로 확인해 정리합니다.",
+  "base_url": "https://01040166508q-arch.github.io/life-money-note",
+  "lang": "ko",
+  "locale": "ko_KR",
+  "author": "몬비아 편집팀",
+  "operator": "몬비아",
+  "email": "yewooda@naver.com",
+  "adsense": {
+    "client": "",
+    "slot_in_article": "",
+    "slot_bottom": "",
+    "note": "구글 애드센스 승인 후 client에 ca-pub-... 형식의 ID를, slot에 광고 단위 번호를 넣고 build.py를 다시 실행하면 광고가 활성화됩니다. ads.txt도 함께 채워 주세요."
+  },
+  "analytics": {
+    "ga4_id": "",
+    "note": "구글 애널리틱스(GA4) 측정 ID(G-XXXXXXX)를 넣으면 모든 페이지에 스크립트가 자동 삽입됩니다."
+  },
+  "categories": [
+    {
+      "slug": "tax",
+      "name": "세금·환급",
+      "description": "연말정산, 경정청구, 종합소득세처럼 내가 낸 세금을 돌려받는 방법을 정리합니다."
+    },
+    {
+      "slug": "insurance",
+      "name": "건강보험·보험",
+      "description": "건강보험료 산정 원리와 줄이는 방법, 실손·진료비 관련 정보를 다룹니다."
+    },
+    {
+      "slug": "benefit",
+      "name": "정부지원금",
+      "description": "근로장려금, 보조금24, 각종 지원금의 조건과 신청 일정을 정리합니다."
+    },
+    {
+      "slug": "life",
+      "name": "생활꿀팁",
+      "description": "고지서·공과금·구독료처럼 매달 새는 돈을 줄이는 생활 정보를 모읍니다."
+    }
+  ]
+}
