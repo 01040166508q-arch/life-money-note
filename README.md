@@ -4,7 +4,7 @@
 **Python 3 표준 라이브러리 + Pillow**만으로 빌드됩니다.
 
 - 라이브: https://life-money-note.pages.dev (Cloudflare Pages)
-- 미러: https://01040166508q-arch.github.io/life-money-note/
+- 미러: https://life-money-note.pages.dev/
 
 ## 구조
 
