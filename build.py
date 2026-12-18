@@ -499,12 +499,14 @@ def base_ctx(cfg, pages):
             f"gtag('js',new Date());gtag('config','{ga}');</script>"
         )
     adsense_head = ""
+    adsense_meta = ""
     client = cfg.get("adsense", {}).get("client", "")
     if client:
         adsense_head = (
             f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
             f'?client={client}" crossorigin="anonymous"></script>'
         )
+        adsense_meta = f'<meta name="google-adsense-account" content="{esc(client)}">'
     return {
         "SITE_NAME": esc(cfg["site_name"]),
         "SITE_NAME_EN": esc(cfg["site_name_en"]),
@@ -516,6 +518,7 @@ def base_ctx(cfg, pages):
         "NAV_PAGES": nav_pages,
         "ANALYTICS": analytics,
         "ADSENSE_HEAD": adsense_head,
+        "ADSENSE_META": adsense_meta,
         "ROBOTS": "index,follow,max-image-preview:large",
         "YEAR": date.today().year,
     }
@@ -942,14 +945,14 @@ Sitemap: {cfg['base_url']}/sitemap.xml
 """,
     )
 
-    write(
-        "ads.txt",
-        """# 생활머니노트 ads.txt
-# 구글 애드센스 승인을 받으면 아래 주석을 풀고 pub- 뒤의 16자리 ID를 실제 값으로 바꾸세요.
-# (애드센스 > 사이트 > ads.txt 관리 화면에서 제공하는 한 줄을 그대로 붙여넣어도 됩니다)
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-""",
-    )
+    adsense_client = cfg.get("adsense", {}).get("client", "")
+    ads_txt_lines = ["# 생활머니노트 ads.txt"]
+    if adsense_client:
+        pub_id = adsense_client.replace("ca-", "", 1)
+        ads_txt_lines.append(f"google.com, {pub_id}, DIRECT, f08c47fec0942fa0")
+    else:
+        ads_txt_lines.append("# config.json 의 adsense.client 를 채우면 이 ads.txt 에 자동으로 반영됩니다.")
+    write("ads.txt", "\n".join(ads_txt_lines) + "\n")
 
     print(
         f"빌드 완료: 글 {len(posts)}편, 페이지 {len(pages)}개, 태그 {len(tag_map)}개 → {DIST}"

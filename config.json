@@ -10,10 +10,10 @@
   "operator": "몬비아",
   "email": "yewooda@naver.com",
   "adsense": {
-    "client": "",
+    "client": "ca-pub-2334270445550781",
     "slot_in_article": "",
     "slot_bottom": "",
-    "note": "구글 애드센스 승인 후 client에 ca-pub-... 형식의 ID를, slot에 광고 단위 번호를 넣고 build.py를 다시 실행하면 광고가 활성화됩니다. ads.txt도 함께 채워 주세요."
+    "note": "애드센스 계정(pub-2334270445550781) 사이트 연결 완료. 광고 단위를 만들면 slot에 번호를 넣고 build.py를 다시 실행하세요. ads.txt와 google-adsense-account 메타태그는 client 값에서 자동 생성됩니다."
   },
   "analytics": {
     "ga4_id": "",
