@@ -516,6 +516,7 @@ def base_ctx(cfg, pages):
         "NAV_PAGES": nav_pages,
         "ANALYTICS": analytics,
         "ADSENSE_HEAD": adsense_head,
+        "ROBOTS": "index,follow,max-image-preview:large",
         "YEAR": date.today().year,
     }
 
@@ -807,6 +808,7 @@ def build():
             tag_map.setdefault(slugify(t), {"name": t, "posts": []})["posts"].append(p)
     for key, info in tag_map.items():
         cards = "".join(post_card(cfg, p) for p in info["posts"])
+        tag_base = {**base, "ROBOTS": "noindex,follow"}
         body = render(
             tpl_list,
             HEADING=f"#{esc(info['name'])}",
@@ -819,7 +821,7 @@ def build():
             f"tag/{key}/index.html",
             render(
                 tpl_base,
-                **base,
+                **tag_base,
                 TITLE=f"#{info['name']} 태그 글 | {cfg['site_name']}",
                 DESCRIPTION=esc(f"{info['name']} 태그로 묶은 생활금융 정보 글 모음입니다."),
                 CANONICAL=f"{cfg['base_url']}/tag/{key}/",
