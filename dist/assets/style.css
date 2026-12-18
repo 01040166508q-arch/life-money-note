@@ -190,6 +190,12 @@ h1,h2,h3,h4{line-height:1.35;letter-spacing:-0.02em;margin:0}
 }
 .adsbygoogle{margin:8px 0}
 
+/* 본문 하단 CTA */
+.article-cta{margin:32px 0 0;padding:22px 22px 20px;border:1px solid #cfe0ef;border-left:4px solid var(--brand);border-radius:12px;background:linear-gradient(180deg,#f5f9fd 0%,#eef5fb 100%)}
+.article-cta p{margin:0 0 14px;font-size:16px;line-height:1.65;color:var(--brand-dark);font-weight:600;letter-spacing:-0.01em}
+.article-cta .cta-btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--brand);color:#fff;font-size:15.5px;font-weight:700;line-height:1.3}
+.article-cta .cta-btn:hover{background:var(--brand-dark);text-decoration:none}
+
 /* 글 하단 */
 .article-foot{margin-top:8px}
 .source-note{font-size:14px;color:var(--muted);background:var(--soft);border-radius:10px;padding:14px 16px}
@@ -258,8 +264,10 @@ h1,h2,h3,h4{line-height:1.35;letter-spacing:-0.02em;margin:0}
   .toc{padding:14px 16px}
   .toc li.lv3{display:none}
   .article-wrap{padding-bottom:48px}
+  .article-cta{padding:18px 16px 16px}
+  .article-cta .cta-btn{display:block;text-align:center}
 }
 @media print{
-  .site-header,.site-footer,.ad-block,.related,.toc{display:none}
+  .site-header,.site-footer,.ad-block,.related,.toc,.article-cta{display:none}
   body{font-size:11pt}
 }
