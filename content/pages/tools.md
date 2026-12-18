@@ -13,7 +13,7 @@ menu_order: 0
 
 ### 1. 프리랜서 3.3% 실수령액 계산기
 
-- **주소**: [freelance-net-calc.pages.dev](https://freelance-net-calc.pages.dev)
+- **주소**: [freelance-net-calc-6di.pages.dev](https://freelance-net-calc-6di.pages.dev)
 - 계약금액을 넣으면 원천징수 3.3%(소득세 3% + 지방소득세 0.3%)를 뺀 실수령액을 보여 줍니다.
 - 연간 수입을 넣으면 단순경비율과 기본세율로 **5월 종합소득세 예상액**과 환급·추납 방향까지 계산합니다.
 - '실수령 300만 원'처럼 받고 싶은 금액에서 계약금액을 역산할 수도 있습니다.
